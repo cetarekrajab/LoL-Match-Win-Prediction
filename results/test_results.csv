@@ -1,0 +1,5 @@
+,accuracy,precision,recall,f1,auc,log_loss
+Majority class,0.5013,0.0,0.0,0.0,0.5,0.6931
+Gold-diff rule,0.7186,0.7158,0.7226,0.7192,0.8026,
+Logistic regression,0.7119,0.7074,0.7199,0.7136,0.8086,0.5278
+Neural network,0.7186,0.7164,0.7212,0.7188,0.8103,0.5255

@@ -1,0 +1,13 @@
+Latest corrected run on data/high_diamond_ranked_10min.csv
+Rows: 9879; features: 14
+Split: train=6915, validation=1482, test=1482
+CV: stratified 5-fold; fold-specific median imputation and scaling
+Selected logistic regression L2: 0.0
+Selected neural network: hidden=4, L2=0.001
+Neural network early-stopping run: 31 epochs
+
+Test metrics (accuracy, precision, recall, F1, ROC-AUC, log loss)
+Majority class:      0.5013, 0.0000, 0.0000, 0.0000, 0.5000, 0.6931
+Gold-difference:     0.7186, 0.7158, 0.7226, 0.7192, 0.8026, not applicable
+Logistic regression: 0.7119, 0.7074, 0.7199, 0.7136, 0.8086, 0.5278
+Neural network:      0.7186, 0.7164, 0.7212, 0.7188, 0.8103, 0.5255
